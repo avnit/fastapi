@@ -7,6 +7,82 @@ hide:
 
 ## Latest Changes
 
+## 0.170.9 (2026-12-31)
+
+### Fixes
+
+* 🐛 Prevent dependency caches from keeping overrides and apps alive. PR [#17082](https://github.com/fastapi/fastapi/pull/17082) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.8 (2026-12-30)
+
+### Fixes
+
+* 🐛 Fix OpenAPI generation with more than 128 parameter models. PR [#17076](https://github.com/fastapi/fastapi/pull/17076) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.7 (2026-12-30)
+
+### Fixes
+
+* 🐛 Fix OpenAPI callbacks from included routers. PR [#17074](https://github.com/fastapi/fastapi/pull/17074) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.6 (2026-12-30)
+
+### Fixes
+
+* 🐛 Fix PEP 695 return type aliases for streaming endpoints. PR [#17072](https://github.com/fastapi/fastapi/pull/17072) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.5 (2026-12-30)
+
+### Fixes
+
+* 🐛 Fix repeated request values for PEP 695 list aliases. PR [#17070](https://github.com/fastapi/fastapi/pull/17070) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.4 (2026-12-29)
+
+### Fixes
+
+* 🐛 Fix PEP 695 dependency aliases wrapped in `Annotated`. PR [#17068](https://github.com/fastapi/fastapi/pull/17068) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.3 (2026-12-29)
+
+### Fixes
+
+* 🐛 Fix `Annotated` return types for streaming endpoints. PR [#17065](https://github.com/fastapi/fastapi/pull/17065) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.2 (2026-12-29)
+
+### Fixes
+
+* 🐛 Fix bare `collections.abc` return annotations for streaming endpoints. PR [#17058](https://github.com/fastapi/fastapi/pull/17058) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.1 (2026-12-28)
+
+### Fixes
+
+* 🐛 Fix `Content-Length` for `205 Reset Content` responses. PR [#17054](https://github.com/fastapi/fastapi/pull/17054) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.170.0 (2026-12-28)
+
+### Features
+
+* ✨ Add automatic `HEAD` support for `GET` routes. PR [#17052](https://github.com/fastapi/fastapi/pull/17052) by [@tiangolo](https://github.com/tiangolo).
+
+### Internal
+
+* 🔒 Generate attestations for PyPI releases. PR [#17051](https://github.com/fastapi/fastapi/pull/17051) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.169.1 (2026-12-27)
+
+### Fixes
+
+* 🐛 Validate individual request parameters using Pydantic's string mode. PR [#17043](https://github.com/fastapi/fastapi/pull/17043) by [@tiangolo](https://github.com/tiangolo).
+
+## 0.169.0 (2026-12-27)
+
+### Features
+
+* ✨ Add MCP support with `app.mcp()` and FastMCP. PR [#17036](https://github.com/fastapi/fastapi/pull/17036) by [@tiangolo](https://github.com/tiangolo).
+
 ## 0.168.5 (2026-12-25)
 
 This release includes significant **performance improvements** for applications with many routes. ⚡
